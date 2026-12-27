@@ -212,6 +212,7 @@
   .exp-card .idx{font-family:var(--serif); font-size:13px; color:var(--gold); font-weight:600;}
   .exp-card h3{font-size:16px; margin-top:10px;}
   .exp-card p{font-size:13.5px; color:var(--text-dim); margin-top:10px;}
+  .skills-list{display:flex; flex-wrap:wrap; gap:10px; margin-top:40px; padding-top:40px; border-top:1px solid var(--border);}
 
   /* LIFECYCLE */
   .lifecycle{padding:100px 0; border-bottom:1px solid var(--border);}
@@ -279,15 +280,15 @@
   <nav>
     <div class="brand">Abhinav <span>Rastogi</span></div>
     <div class="navlinks">
-      <a href="#impact">Impact</a>
       <a href="#experience">Career</a>
-      <a href="#case-study">Case Study</a>
-      <a href="#ai-work">AI Systems</a>
+      <a href="#impact">Impact</a>
       <a href="#expertise">Expertise</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#case-study">Case Study</a>
       <a href="#newsletter">Newsletter</a>
     </div>
     <div class="navcta">
-      <a class="btn btn-ghost" href="mailto:abhinavrasttogi@gmail.com">Email</a>
+      <a class="btn btn-ghost" href="assets/Abhinav-Rastogi-Resume.pdf" download>Resume ↓</a>
       <a class="btn btn-gold" href="https://www.linkedin.com/in/abhinavrasttogi" target="_blank" rel="noopener">Connect ↗</a>
     </div>
   </nav>
@@ -300,9 +301,9 @@
       <h1>Enterprise accounts that <span class="accent">renew</span>, expand,<br>and become your best <span class="accent">reference</span>.</h1>
       <p class="hero-sub">11+ years building and running the customer success function for B2B SaaS companies across APAC, EMEA and North America — owning a $15.8M, 125&#43; account enterprise portfolio, a six-person CSM team, and the operating model behind both.</p>
       <div class="hero-ctas">
-        <a class="btn btn-gold" href="https://www.linkedin.com/in/abhinavrasttogi" target="_blank" rel="noopener">View LinkedIn profile ↗</a>
+        <a class="btn btn-gold" href="assets/Abhinav-Rastogi-Resume.pdf" download>Download Resume ↓</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/abhinavrasttogi" target="_blank" rel="noopener">View LinkedIn profile ↗</a>
         <a class="btn btn-ghost" href="mailto:abhinavrasttogi@gmail.com">Get in touch</a>
-        <a class="btn btn-ghost" href="#newsletter">Read the newsletter</a>
       </div>
       <div class="stat-row">
         <div class="stat"><div class="num">$15.8M</div><div class="lbl">ARR portfolio owned</div></div>
@@ -324,6 +325,38 @@
         <div class="pstat"><div class="num">6</div><div class="lbl">Enterprise CSMs hired &amp; coached</div></div>
         <div class="pstat"><div class="num">+15 pts</div><div class="lbl">NPS improvement</div></div>
         <div class="pstat"><div class="num">$250K</div><div class="lbl">Annual savings, enablement programme</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="experience" id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="kicker">Career</span>11+ years, four companies, one throughline: retention and expansion.</h2>
+      <p>From franchise renewals to a $15.8M enterprise portfolio — the roles that built the operating model.</p>
+    </div>
+    <div class="exp-timeline">
+      <div class="exp-entry">
+        <div class="exp-head"><div class="exp-role">Associate Director, Customer Success &amp; Strategy</div><div class="exp-dates">Jul 2021 – Present</div></div>
+        <div class="exp-co">Disprz — LMS / L&amp;D SaaS Platform</div>
+        <p>Own a $15.8M, 125+ account enterprise portfolio across APAC, EMEA and North America; hire, coach and mentor six enterprise CSMs. Built the Churn Recovery Council, the 30-60-90 Day Command Centre, and the Customer Learning Maturity Model.</p>
+      </div>
+      <div class="exp-entry">
+        <div class="exp-head"><div class="exp-role">Senior Customer Success Manager</div><div class="exp-dates">Nov 2018 – Jun 2021</div></div>
+        <div class="exp-co">IndiaMart Intermesh Ltd — B2B Marketplace SaaS</div>
+        <p>Led and coached a 15-member CS team across a 200+ account portfolio in India while directly owning strategic enterprise accounts. Held retention above 90%, delivered 20% YoY revenue growth, and ran QBRs/EBRs with major enterprise accounts. Recognized as Best Team Leader, Customer Success, FY2020-21.</p>
+        <div class="exp-clients"><span>LG</span><span>Panasonic</span><span>JCB</span><span>Mahindra</span></div>
+      </div>
+      <div class="exp-entry">
+        <div class="exp-head"><div class="exp-role">Customer Success Manager</div><div class="exp-dates">Apr 2018 – Jun 2018</div></div>
+        <div class="exp-co">Markk Inc. — Consumer SaaS Platform</div>
+        <p>Closed 150+ SaaS contracts (~20% of company revenue) and drove 10,000+ activations across India through structured multi-city onboarding; introduced a post-sale check-in cadence that surfaced early churn signals.</p>
+      </div>
+      <div class="exp-entry">
+        <div class="exp-head"><div class="exp-role">Customer Success Consultant</div><div class="exp-dates">May 2015 – May 2017</div></div>
+        <div class="exp-co">CL Educate Ltd (Career Launcher) — Education &amp; Training</div>
+        <p>Grew course renewals 20% YoY across 25+ franchise and institutional partners through structured account-review cadences that caught learner drop-off risk early.</p>
       </div>
     </div>
   </div>
@@ -376,33 +409,59 @@
   </div>
 </section>
 
-<section class="experience" id="experience">
+<section class="expertise" id="expertise">
   <div class="wrap">
     <div class="section-head">
-      <h2><span class="kicker">Career</span>11+ years, four companies, one throughline: retention and expansion.</h2>
-      <p>From franchise renewals to a $15.8M enterprise portfolio — the roles that built the operating model.</p>
+      <h2><span class="kicker">Core expertise</span>What I'm built for.</h2>
     </div>
-    <div class="exp-timeline">
-      <div class="exp-entry">
-        <div class="exp-head"><div class="exp-role">Associate Director, Customer Success &amp; Strategy</div><div class="exp-dates">Jul 2021 – Present</div></div>
-        <div class="exp-co">Disprz — LMS / L&amp;D SaaS Platform</div>
-        <p>Own a $15.8M, 125+ account enterprise portfolio across APAC, EMEA and North America; hire, coach and mentor six enterprise CSMs. Built the Churn Recovery Council, the 30-60-90 Day Command Centre, and the Customer Learning Maturity Model.</p>
+    <div class="exp-grid">
+      <div class="exp-card"><div class="idx">01</div><h3>Revenue retention &amp; NRR/GRR</h3><p>Churn modeling, renewal forecasting, and expansion identification across complex, multi-region enterprise portfolios.</p></div>
+      <div class="exp-card"><div class="idx">02</div><h3>Executive stakeholder management</h3><p>Multi-threaded C-suite relationships, QBRs/EBRs, escalation ownership, and long-cycle renewal negotiations.</p></div>
+      <div class="exp-card"><div class="idx">03</div><h3>AI-led CS operations</h3><p>GenAI rollouts, Claude MCP automation, and data-driven CS workflows built with modern agentic tooling.</p></div>
+      <div class="exp-card"><div class="idx">04</div><h3>CS operating model design</h3><p>Health scoring, risk governance, Voice of Customer programmes, and the Customer Learning Maturity Model, built from scratch.</p></div>
+      <div class="exp-card"><div class="idx">05</div><h3>Team leadership &amp; coaching</h3><p>Hired, coached and mentored CSM teams from 6 to 15 across enterprise and mid-market segments.</p></div>
+      <div class="exp-card"><div class="idx">06</div><h3>Global account strategy</h3><p>Enterprise portfolios across APAC, EMEA and North America — navigating regional, cultural and time-zone complexity at scale.</p></div>
+    </div>
+    <div class="skills-list">
+      <span class="chip">Customer Success Strategy</span><span class="chip">Customer Lifecycle Management</span>
+      <span class="chip">Enterprise Account Management</span><span class="chip">Customer Adoption</span>
+      <span class="chip">Value Realization</span><span class="chip">Retention &amp; Churn Reduction</span>
+      <span class="chip">Renewals</span><span class="chip">Upsell &amp; Cross-sell</span>
+      <span class="chip">Net Revenue Retention (NRR)</span><span class="chip">Gross Revenue Retention (GRR)</span>
+      <span class="chip">Implementation Process Oversight</span><span class="chip">Technical Troubleshooting</span>
+      <span class="chip">Root Cause Analysis</span><span class="chip">Escalation Management</span>
+      <span class="chip">API &amp; SSO Integration</span><span class="chip">QBR/EBR</span>
+      <span class="chip">Executive Stakeholder Management</span><span class="chip">Voice of Customer</span>
+      <span class="chip">Customer Health Scoring</span><span class="chip">NPS</span>
+      <span class="chip">Team Leadership</span><span class="chip">Coaching &amp; Mentoring</span>
+      <span class="chip">Cross-Functional Collaboration</span>
+    </div>
+  </div>
+</section>
+
+<section class="credentials" id="credentials">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="kicker">Credentials</span>Certifications, awards &amp; education.</h2>
+    </div>
+    <div class="cred-grid">
+      <div>
+        <h3>Certifications</h3>
+        <div class="cred-item"><span class="t">Customer Success Manager — Success Coaching Level 4</span><span class="s">SuccessHACKER</span></div>
+        <div class="cred-item"><span class="t">GenAI for Business Strategy</span><span class="s">DeepLearning.AI</span></div>
+        <div class="cred-item"><span class="t">Building AI Agents</span><span class="s">N8N</span></div>
+        <div class="cred-item"><span class="t">Agile Project Management</span><span class="s">Atlassian University</span></div>
+        <div class="cred-item"><span class="t">Customer Success &amp; Key Account Management</span><span class="s">LinkedIn Learning</span></div>
+        <div class="cred-item"><span class="t">MBA, Marketing &amp; HR</span><span class="s">IMT Nagpur</span></div>
+        <div class="cred-item"><span class="t">B.Tech, Electronics &amp; Communication</span><span class="s">M.I.E.T Meerut</span></div>
       </div>
-      <div class="exp-entry">
-        <div class="exp-head"><div class="exp-role">Senior Customer Success Manager</div><div class="exp-dates">Nov 2018 – Jun 2021</div></div>
-        <div class="exp-co">IndiaMart Intermesh Ltd — B2B Marketplace SaaS</div>
-        <p>Led and coached a 15-member CS team across a 200+ account portfolio in India while directly owning strategic enterprise accounts. Held retention above 90%, delivered 20% YoY revenue growth, and ran QBRs/EBRs with major enterprise accounts. Recognized as Best Team Leader, Customer Success, FY2020-21.</p>
-        <div class="exp-clients"><span>LG</span><span>Panasonic</span><span>JCB</span><span>Mahindra</span></div>
-      </div>
-      <div class="exp-entry">
-        <div class="exp-head"><div class="exp-role">Customer Success Manager</div><div class="exp-dates">Apr 2018 – Jun 2018</div></div>
-        <div class="exp-co">Markk Inc. — Consumer SaaS Platform</div>
-        <p>Closed 150+ SaaS contracts (~20% of company revenue) and drove 10,000+ activations across India through structured multi-city onboarding; introduced a post-sale check-in cadence that surfaced early churn signals.</p>
-      </div>
-      <div class="exp-entry">
-        <div class="exp-head"><div class="exp-role">Customer Success Consultant</div><div class="exp-dates">May 2015 – May 2017</div></div>
-        <div class="exp-co">CL Educate Ltd (Career Launcher) — Education &amp; Training</div>
-        <p>Grew course renewals 20% YoY across 25+ franchise and institutional partners through structured account-review cadences that caught learner drop-off risk early.</p>
+      <div>
+        <h3>Awards &amp; recognition</h3>
+        <div class="cred-item"><span class="t">Top Performer of the Year — Amiigo/Amazon Europe $2.2M Expansion</span><span class="s">Disprz, 2026</span></div>
+        <div class="cred-item"><span class="t">CS Leader — Enterprise Category Award</span><span class="s">Disprz, FY2024–25</span></div>
+        <div class="cred-item"><span class="t">Employee Spotlight Award</span><span class="s">Disprz, FY2023–24</span></div>
+        <div class="cred-item"><span class="t">Best Team Leader — Customer Success</span><span class="s">IndiaMart, FY2020–21</span></div>
+        <div class="cred-item"><span class="t">Author, LinkedIn Newsletter</span><span class="s">CS &amp; SaaS Growth</span></div>
       </div>
     </div>
   </div>
@@ -479,18 +538,14 @@
   </div>
 </section>
 
-<section class="expertise" id="expertise">
+<section class="stack-sec">
   <div class="wrap">
-    <div class="section-head">
-      <h2><span class="kicker">Core expertise</span>What I'm built for.</h2>
-    </div>
-    <div class="exp-grid">
-      <div class="exp-card"><div class="idx">01</div><h3>Revenue retention &amp; NRR/GRR</h3><p>Churn modeling, renewal forecasting, and expansion identification across complex, multi-region enterprise portfolios.</p></div>
-      <div class="exp-card"><div class="idx">02</div><h3>Executive stakeholder management</h3><p>Multi-threaded C-suite relationships, QBRs/EBRs, escalation ownership, and long-cycle renewal negotiations.</p></div>
-      <div class="exp-card"><div class="idx">03</div><h3>AI-led CS operations</h3><p>GenAI rollouts, Claude MCP automation, and data-driven CS workflows built with modern agentic tooling.</p></div>
-      <div class="exp-card"><div class="idx">04</div><h3>CS operating model design</h3><p>Health scoring, risk governance, Voice of Customer programmes, and the Customer Learning Maturity Model, built from scratch.</p></div>
-      <div class="exp-card"><div class="idx">05</div><h3>Team leadership &amp; coaching</h3><p>Hired, coached and mentored CSM teams from 6 to 15 across enterprise and mid-market segments.</p></div>
-      <div class="exp-card"><div class="idx">06</div><h3>Global account strategy</h3><p>Enterprise portfolios across APAC, EMEA and North America — navigating regional, cultural and time-zone complexity at scale.</p></div>
+    <h2><span class="kicker">Stack</span>Tools I run customer success on.</h2>
+    <div class="stack-list">
+      <span class="chip">Gainsight</span><span class="chip">Salesforce</span><span class="chip">HubSpot</span>
+      <span class="chip">ChurnZero</span><span class="chip">Claude (MCP)</span><span class="chip">N8N</span>
+      <span class="chip">Jira</span><span class="chip">Confluence</span><span class="chip">Looker</span>
+      <span class="chip">Disprz LMS</span><span class="chip">Google Workspace</span>
     </div>
   </div>
 </section>
@@ -536,46 +591,6 @@
         <div class="num">2K+</div>
         <div class="lbl">LinkedIn subscribers</div>
         <a class="btn btn-gold" href="https://www.linkedin.com/in/abhinavrasttogi" target="_blank" rel="noopener">Subscribe on LinkedIn ↗</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="stack-sec">
-  <div class="wrap">
-    <h2><span class="kicker">Stack</span>Tools I run customer success on.</h2>
-    <div class="stack-list">
-      <span class="chip">Gainsight</span><span class="chip">Salesforce</span><span class="chip">HubSpot</span>
-      <span class="chip">ChurnZero</span><span class="chip">Claude (MCP)</span><span class="chip">N8N</span>
-      <span class="chip">Jira</span><span class="chip">Confluence</span><span class="chip">Looker</span>
-      <span class="chip">Disprz LMS</span><span class="chip">Google Workspace</span>
-    </div>
-  </div>
-</section>
-
-<section class="credentials">
-  <div class="wrap">
-    <div class="section-head">
-      <h2><span class="kicker">Credentials</span>Certifications, awards &amp; education.</h2>
-    </div>
-    <div class="cred-grid">
-      <div>
-        <h3>Certifications</h3>
-        <div class="cred-item"><span class="t">Customer Success Manager — Success Coaching Level 4</span><span class="s">SuccessHACKER</span></div>
-        <div class="cred-item"><span class="t">GenAI for Business Strategy</span><span class="s">DeepLearning.AI</span></div>
-        <div class="cred-item"><span class="t">Building AI Agents</span><span class="s">N8N</span></div>
-        <div class="cred-item"><span class="t">Agile Project Management</span><span class="s">Atlassian University</span></div>
-        <div class="cred-item"><span class="t">Customer Success &amp; Key Account Management</span><span class="s">LinkedIn Learning</span></div>
-        <div class="cred-item"><span class="t">MBA, Marketing &amp; HR</span><span class="s">IMT Nagpur</span></div>
-        <div class="cred-item"><span class="t">B.Tech, Electronics &amp; Communication</span><span class="s">M.I.E.T Meerut</span></div>
-      </div>
-      <div>
-        <h3>Awards &amp; recognition</h3>
-        <div class="cred-item"><span class="t">Top Performer of the Year — Amiigo/Amazon Europe $2.2M Expansion</span><span class="s">Disprz, 2026</span></div>
-        <div class="cred-item"><span class="t">CS Leader — Enterprise Category Award</span><span class="s">Disprz, FY2024–25</span></div>
-        <div class="cred-item"><span class="t">Employee Spotlight Award</span><span class="s">Disprz, FY2023–24</span></div>
-        <div class="cred-item"><span class="t">Best Team Leader — Customer Success</span><span class="s">IndiaMart, FY2020–21</span></div>
-        <div class="cred-item"><span class="t">Author, LinkedIn Newsletter</span><span class="s">CS &amp; SaaS Growth</span></div>
       </div>
     </div>
   </div>
