@@ -3,831 +3,516 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abhinav Rastogi — Customer Success Leader</title>
+<title>Abhinav Rastogi — Customer Success &amp; Strategy Leader</title>
+<meta name="description" content="Associate Director, Customer Success &amp; Strategy at Disprz. 11+ years leading enterprise CS across APAC, EMEA and North America. $15.8M ARR, 125+ accounts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --ink:#0d1117;
-  --ink-2:#3c4043;
-  --ink-3:#5f6368;
-  --ink-4:#9aa0a6;
-  --surface:#ffffff;
-  --surface-2:#f8f9fa;
-  --surface-3:#f1f3f4;
-  --border:#e8eaed;
-  --teal:#1d9e75;
-  --teal-dk:#0f6e56;
-  --teal-lt:#e1f5ee;
-  --teal-mid:#5dcaa5;
-  --amber:#f29900;
-  --amber-lt:#fef7e0;
-  --blue:#1a73e8;
-  --blue-lt:#e8f0fe;
-  --navy:#0a1628;
-  --r-sm:8px;
-  --r-md:12px;
-  --r-lg:16px;
-  --r-xl:24px;
-}
-html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
-body{font-family:'Inter',system-ui,sans-serif;background:var(--surface);color:var(--ink);line-height:1.6}
-a{text-decoration:none;color:inherit}
-img{max-width:100%;display:block}
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#f7f6f1;
+    --panel:#ffffff;
+    --panel-2:#f3f1ea;
+    --border:rgba(17,25,43,0.10);
+    --border-2:rgba(17,25,43,0.18);
+    --text:#13192b;
+    --text-dim:#525a6c;
+    --text-dimmer:#5f6678;
+    --ink:#13192b;
+    --ink-soft:#232c45;
+    --gold:#8a6a1f;
+    --gold-soft:#7a5d1a;
+    --gold-dim:rgba(138,106,31,0.10);
+    --navy-accent:#5b7fb5;
+    --serif:'Fraunces', serif;
+    --sans:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--sans);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 32px;}
+  section{position:relative;}
+  .eyebrow{
+    font-size:12px; letter-spacing:0.14em; text-transform:uppercase;
+    color:var(--gold-soft); font-weight:600;
+  }
+  h1,h2,h3{font-family:var(--serif); font-weight:600; letter-spacing:-0.01em;}
+  .section-head{max-width:680px; margin-bottom:48px;}
+  .section-head h2{font-size:clamp(28px,3.4vw,40px); color:var(--text);}
+  .section-head h2 .kicker{
+    display:block; font-family:var(--sans); font-size:12px; letter-spacing:0.14em;
+    text-transform:uppercase; color:var(--gold-soft); font-weight:600; margin-bottom:12px;
+  }
+  .section-head p{color:var(--text-dim); margin-top:14px; font-size:16px;}
+  .divider{height:1px; background:linear-gradient(90deg, transparent, var(--border-2), transparent);}
 
-/* ── NAV ─────────────────────────────────────────────── */
-nav{
-  position:fixed;top:0;left:0;right:0;z-index:200;
-  height:64px;background:rgba(255,255,255,0.92);
-  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-  border-bottom:1px solid var(--border);
-  display:flex;align-items:center;justify-content:space-between;
-  padding:0 5%;
-}
-.nav-logo{font-family:'Google Sans',sans-serif;font-size:17px;font-weight:700;color:var(--ink)}
-.nav-logo span{color:var(--teal)}
-.nav-links{display:flex;align-items:center;gap:4px}
-.nav-links a{
-  font-size:13px;font-weight:500;color:var(--ink-3);
-  padding:8px 12px;border-radius:100px;
-  transition:background .15s,color .15s;
-}
-.nav-links a:hover{background:var(--surface-3);color:var(--ink)}
-.nav-cta{
-  background:var(--teal);color:#fff!important;
-  padding:8px 18px!important;border-radius:100px!important;
-  font-weight:600!important;
-  transition:background .15s,transform .1s!important;
-}
-.nav-cta:hover{background:var(--teal-dk)!important;transform:translateY(-1px)}
+  /* NAV */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(255,255,255,0.86); backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--border);
+  }
+  nav{display:flex; align-items:center; justify-content:space-between; padding:18px 32px; max-width:var(--maxw); margin:0 auto;}
+  .brand{font-family:var(--serif); font-weight:600; font-size:19px; letter-spacing:0.01em;}
+  .brand span{color:var(--gold-soft);}
+  .navlinks{display:flex; align-items:center; gap:34px;}
+  .navlinks a{font-size:14px; color:var(--text-dim); font-weight:500; transition:color .2s;}
+  .navlinks a:hover{color:var(--text);}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:11px 22px; border-radius:3px; font-size:14px; font-weight:600;
+    transition:all .2s; white-space:nowrap; border:1px solid transparent;
+  }
+  .btn-gold{background:var(--ink); color:#ffffff;}
+  .btn-gold:hover{background:var(--ink-soft);}
+  .btn-ghost{border:1px solid var(--border-2); color:var(--text);}
+  .btn-ghost:hover{border-color:var(--ink); background:var(--panel-2);}
+  .navcta{display:flex; align-items:center; gap:14px;}
+  .navlinks, .navcta .btn-ghost{display:none;}
+  @media(min-width:860px){ .navlinks{display:flex;} }
 
-/* ── HERO ────────────────────────────────────────────── */
-.hero{
-  min-height:100vh;padding:0 5%;
-  display:flex;align-items:center;
-  background:var(--navy);
-  overflow:hidden;position:relative;
-}
-.hero-glow{
-  position:absolute;top:-20%;right:-10%;
-  width:600px;height:600px;border-radius:50%;
-  background:radial-gradient(ellipse,rgba(29,158,117,0.12) 0%,transparent 70%);
-  pointer-events:none;
-}
-.hero-inner{
-  position:relative;z-index:1;
-  max-width:1100px;margin:0 auto;width:100%;
-  display:grid;grid-template-columns:1fr 380px;gap:5rem;align-items:center;
-  padding:7rem 0 5rem;
-}
-.hero-eyebrow{
-  display:inline-flex;align-items:center;gap:8px;
-  background:rgba(29,158,117,0.12);
-  border:1px solid rgba(93,202,165,0.25);
-  color:var(--teal-mid);padding:7px 16px;border-radius:100px;
-  font-size:12px;font-weight:600;letter-spacing:0.5px;
-  text-transform:uppercase;margin-bottom:1.5rem;
-}
-.hero-eyebrow::before{
-  content:'';width:6px;height:6px;border-radius:50%;
-  background:var(--teal-mid);animation:pulse 2s infinite;
-}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.5;transform:scale(1.4)}}
-.hero h1{
-  font-family:'Google Sans',sans-serif;
-  font-size:clamp(2.4rem,4.5vw,3.6rem);
-  font-weight:700;color:#fff;
-  line-height:1.1;letter-spacing:-0.5px;
-  margin-bottom:1.25rem;
-}
-.hero h1 .hi{color:rgba(255,255,255,0.5);font-weight:300;font-size:0.65em;display:block;margin-bottom:4px}
-.hero h1 em{color:var(--teal-mid);font-style:normal}
-.hero-sub{
-  font-size:1.05rem;color:rgba(255,255,255,0.55);
-  max-width:520px;line-height:1.75;margin-bottom:2.5rem;
-}
-.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:3rem}
-.btn-solid{
-  display:inline-flex;align-items:center;gap:8px;
-  background:var(--teal);color:#fff;
-  padding:13px 26px;border-radius:100px;
-  font-weight:600;font-size:14px;
-  transition:background .15s,transform .1s;
-}
-.btn-solid:hover{background:var(--teal-dk);transform:translateY(-1px)}
-.btn-ghost{
-  display:inline-flex;align-items:center;gap:8px;
-  background:transparent;color:rgba(255,255,255,0.8);
-  padding:12px 24px;border-radius:100px;
-  border:1px solid rgba(255,255,255,0.18);
-  font-size:14px;font-weight:500;
-  transition:border-color .15s,background .15s;
-}
-.btn-ghost:hover{border-color:var(--teal-mid);background:rgba(29,158,117,0.1)}
-.hero-proof{
-  display:flex;gap:2.5rem;
-  padding-top:2rem;
-  border-top:1px solid rgba(255,255,255,0.07);
-}
-.hero-proof-item .n{
-  font-family:'Google Sans',sans-serif;
-  font-size:2rem;font-weight:700;color:#fff;line-height:1;
-}
-.hero-proof-item .l{font-size:11px;color:rgba(255,255,255,0.4);margin-top:4px;letter-spacing:0.3px}
+  /* HERO */
+  .hero{padding:96px 0 80px; border-bottom:1px solid var(--border); overflow:hidden; position:relative;}
+  .hero::before{
+    content:''; position:absolute; top:-200px; right:-200px; width:560px; height:560px;
+    background:radial-gradient(circle, rgba(201,162,75,0.10), transparent 70%);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid; grid-template-columns:1fr; gap:56px; align-items:start; position:relative;}
+  @media(min-width:980px){ .hero-grid{grid-template-columns:1.25fr 0.9fr;} }
+  .pill{
+    display:inline-flex; align-items:center; gap:8px;
+    border:1px solid var(--border-2); border-radius:30px; padding:7px 16px 7px 12px;
+    font-size:12.5px; letter-spacing:0.05em; color:var(--text-dim); margin-bottom:28px;
+  }
+  .pill .dot{width:7px; height:7px; border-radius:50%; background:var(--gold);}
+  .hero h1{font-size:clamp(34px,4.6vw,56px); line-height:1.12; color:var(--text);}
+  .hero h1 .accent{color:var(--gold-soft);}
+  .hero-sub{margin-top:24px; font-size:17px; color:var(--text-dim); max-width:560px;}
+  .hero-ctas{display:flex; flex-wrap:wrap; gap:12px; margin-top:34px;}
+  .stat-row{display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin-top:56px; border-top:1px solid var(--border);}
+  .stat-row .stat{padding:22px 20px 0 0; border-right:1px solid var(--border);}
+  .stat-row .stat:last-child{border-right:none;}
+  .stat .num{font-family:var(--serif); font-size:28px; color:var(--gold-soft); font-weight:600;}
+  .stat .lbl{font-size:12.5px; color:var(--text-dimmer); margin-top:4px;}
 
-/* HERO CARD */
-.hero-card{
-  background:rgba(255,255,255,0.04);
-  border:1px solid rgba(255,255,255,0.08);
-  border-radius:var(--r-xl);padding:1.75rem;
-}
-.hero-avatar{
-  width:72px;height:72px;border-radius:50%;
-  background:linear-gradient(135deg,var(--teal),var(--teal-dk));
-  display:flex;align-items:center;justify-content:center;
-  font-family:'Google Sans',sans-serif;font-size:1.6rem;font-weight:700;color:#fff;
-  border:2px solid rgba(93,202,165,0.3);
-  margin-bottom:1.25rem;
-}
-.hero-card-name{font-family:'Google Sans',sans-serif;font-size:1.1rem;font-weight:700;color:#fff}
-.hero-card-role{font-size:12px;color:rgba(255,255,255,0.45);margin-bottom:1.5rem}
-.kpi-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.kpi{
-  background:rgba(255,255,255,0.04);
-  border:1px solid rgba(255,255,255,0.07);
-  border-radius:var(--r-md);padding:14px;
-}
-.kpi .v{font-family:'Google Sans',sans-serif;font-size:1.3rem;font-weight:700;color:var(--teal-mid)}
-.kpi .k{font-size:11px;color:rgba(255,255,255,0.4);margin-top:2px}
+  /* PROFILE CARD */
+  .profile-card{
+    background:linear-gradient(180deg, var(--panel), var(--panel-2));
+    border:1px solid var(--border-2); border-radius:10px; padding:32px;
+    box-shadow:0 2px 10px rgba(17,25,43,0.04), 0 1px 2px rgba(17,25,43,0.03);
+  }
+  .profile-top{display:flex; align-items:center; gap:18px;}
+  .avatar{
+    width:84px; height:84px; border-radius:50%; object-fit:cover;
+    border:2px solid var(--gold); padding:3px;
+  }
+  .profile-top .pname{font-family:var(--serif); font-weight:600; font-size:18px; color:var(--text);}
+  .profile-top .role{font-size:13.5px; color:var(--text-dim); margin-top:3px;}
+  .profile-stats{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:28px;}
+  .pstat{background:#ffffff; border:1px solid var(--border); border-radius:7px; padding:16px;}
+  .pstat .num{font-family:var(--serif); font-size:22px; color:var(--gold-soft); font-weight:600;}
+  .pstat .lbl{font-size:12px; color:var(--text-dimmer); margin-top:3px; line-height:1.4;}
 
+  /* IMPACT GRID */
+  .impact{padding:100px 0; border-bottom:1px solid var(--border);}
+  .impact-grid{display:grid; grid-template-columns:1fr; gap:1px; background:var(--border); border:1px solid var(--border); border-radius:10px; overflow:hidden;}
+  @media(min-width:720px){ .impact-grid{grid-template-columns:1fr 1fr;} }
+  @media(min-width:1040px){ .impact-grid{grid-template-columns:1fr 1fr 1fr;} }
+  .impact-card{background:var(--panel); padding:30px; transition:background .2s;}
+  .impact-card:hover{background:var(--panel-2);}
+  .impact-card .big{font-family:var(--serif); font-size:32px; color:var(--gold-soft); font-weight:600;}
+  .impact-card h3{font-size:15.5px; margin-top:10px; color:var(--text); font-weight:600;}
+  .impact-card p{font-size:13.5px; color:var(--text-dim); margin-top:10px;}
+  .impact-card .tag{font-size:11.5px; color:var(--text-dimmer); margin-top:16px; padding-top:14px; border-top:1px solid var(--border); display:block; letter-spacing:.03em; text-transform:uppercase;}
 
-/* ── SHARED SECTION ────────────────────────────────── */
-section{padding:6rem 5%}
-.section-wrap{max-width:1100px;margin:0 auto}
-.section-header{margin-bottom:3rem}
-.label{
-  font-size:11px;font-weight:600;letter-spacing:2px;
-  text-transform:uppercase;color:var(--teal);margin-bottom:10px;
-}
-.title{
-  font-family:'Google Sans',sans-serif;
-  font-size:clamp(1.6rem,2.8vw,2.2rem);
-  font-weight:700;letter-spacing:-0.3px;color:var(--ink);
-  margin-bottom:0.6rem;
-}
-.subtitle{font-size:1rem;color:var(--ink-3);max-width:580px;line-height:1.7}
-.divider{height:1px;background:var(--border);margin:0 5%}
+  /* CASE STUDY */
+  .case{padding:100px 0; border-bottom:1px solid var(--border); background:var(--bg-soft);}
+  .case-card{border:1px solid var(--border-2); border-radius:12px; overflow:hidden; background:var(--panel); box-shadow:0 2px 10px rgba(17,25,43,0.04), 0 1px 2px rgba(17,25,43,0.03);}
+  .case-top{padding:44px 44px 36px; border-bottom:1px solid var(--border);}
+  .case-tag{font-size:11.5px; letter-spacing:.1em; color:var(--gold-soft); text-transform:uppercase; font-weight:600;}
+  .case-top h3{font-size:clamp(22px,2.6vw,30px); margin-top:14px; max-width:720px;}
+  .case-top p{color:var(--text-dim); margin-top:14px; max-width:620px; font-size:15.5px;}
+  .case-stats{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--border);}
+  @media(min-width:720px){ .case-stats{grid-template-columns:repeat(4,1fr);} }
+  .case-stats div{background:var(--panel); padding:26px 28px;}
+  .case-stats .num{font-family:var(--serif); font-size:26px; color:var(--gold-soft); font-weight:600;}
+  .case-stats .lbl{font-size:12.5px; color:var(--text-dimmer); margin-top:4px;}
+  .case-phases{display:grid; grid-template-columns:1fr; gap:0;}
+  @media(min-width:860px){ .case-phases{grid-template-columns:repeat(3,1fr);} }
+  .phase{padding:32px 36px; border-top:1px solid var(--border);}
+  @media(min-width:860px){ .phase{border-top:none; border-left:1px solid var(--border);} .phase:first-child{border-left:none;} }
+  .phase .ph-label{font-size:11.5px; letter-spacing:.1em; color:var(--gold); text-transform:uppercase; font-weight:700;}
+  .phase p{font-size:14px; color:var(--text-dim); margin-top:12px;}
 
-/* ── IMPACT ─────────────────────────────────────────── */
-#impact{background:var(--surface-2)}
-.impact-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:16px;
-}
-.impact-card{
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:var(--r-lg);
-  padding:1.75rem;
-  position:relative;overflow:hidden;
-  transition:border-color .2s,transform .2s;
-}
-.impact-card:hover{border-color:var(--teal);transform:translateY(-2px)}
-.impact-card::after{
-  content:'';position:absolute;top:0;left:0;right:0;height:2px;
-  background:var(--teal);
-}
-.impact-card.amber::after{background:var(--amber)}
-.impact-card.blue::after{background:var(--blue)}
-.impact-num{
-  font-family:'Google Sans',sans-serif;
-  font-size:2.6rem;font-weight:700;color:var(--ink);
-  line-height:1;margin-bottom:8px;
-}
-.impact-num .hi{color:var(--teal)}
-.impact-num .amber{color:var(--amber)}
-.impact-desc{font-size:13px;color:var(--ink-3);line-height:1.5;margin-bottom:14px}
-.chip{
-  display:inline-flex;align-items:center;gap:5px;
-  font-size:11px;font-weight:600;padding:4px 10px;border-radius:100px;
-  background:var(--teal-lt);color:var(--teal-dk);
-}
-.chip.amber{background:var(--amber-lt);color:#7a4f00}
-.chip.blue{background:var(--blue-lt);color:#1557b0}
+  /* AI WORK */
+  .aiwork{padding:100px 0; border-bottom:1px solid var(--border);}
+  .ai-grid{display:grid; grid-template-columns:1fr; gap:18px;}
+  @media(min-width:760px){ .ai-grid{grid-template-columns:1fr 1fr;} }
+  .ai-card{border:1px solid var(--border); border-radius:10px; padding:28px; background:var(--panel); box-shadow:0 2px 10px rgba(17,25,43,0.04), 0 1px 2px rgba(17,25,43,0.03);}
+  .ai-card .stack{font-size:11.5px; color:var(--gold-soft); letter-spacing:.04em; text-transform:uppercase; font-weight:600;}
+  .ai-card h3{font-size:17px; margin-top:12px;}
+  .ai-card p{font-size:14px; color:var(--text-dim); margin-top:12px;}
+  .ai-card .foot{font-size:12px; color:var(--text-dimmer); margin-top:18px; padding-top:14px; border-top:1px solid var(--border);}
 
-/* ── CASE STUDY ─────────────────────────────────────── */
-#casestudy{background:var(--surface)}
-.cs-card{
-  background:var(--navy);
-  border-radius:var(--r-xl);
-  overflow:hidden;
-}
-.cs-top{
-  padding:3rem 3rem 2rem;
-  display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:start;
-}
-.cs-badge{
-  display:inline-flex;align-items:center;gap:8px;
-  background:rgba(239,159,39,0.15);
-  border:1px solid rgba(239,159,39,0.25);
-  color:#fac765;padding:6px 14px;border-radius:100px;
-  font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;
-  margin-bottom:1rem;
-}
-.cs-card h3{
-  font-family:'Google Sans',sans-serif;
-  font-size:1.6rem;font-weight:700;color:#fff;
-  line-height:1.25;margin-bottom:0.75rem;
-}
-.cs-card p{font-size:14px;color:rgba(255,255,255,0.55);line-height:1.7;max-width:600px}
-.cs-arrow{
-  font-family:'Google Sans',sans-serif;
-  font-size:4rem;font-weight:700;
-  color:var(--teal-mid);line-height:1;
-  white-space:nowrap;padding-top:0.5rem;
-}
-.cs-metrics{
-  display:grid;grid-template-columns:repeat(4,1fr);
-  border-top:1px solid rgba(255,255,255,0.06);
-}
-.cs-metric{
-  padding:1.75rem 2rem;
-  border-right:1px solid rgba(255,255,255,0.06);
-}
-.cs-metric:last-child{border-right:none}
-.cs-metric .v{
-  font-family:'Google Sans',sans-serif;
-  font-size:2rem;font-weight:700;color:var(--teal-mid);
-  line-height:1;
-}
-.cs-metric .l{font-size:12px;color:rgba(255,255,255,0.4);margin-top:6px}
-.cs-story{
-  padding:2rem 3rem;
-  background:rgba(255,255,255,0.02);
-  border-top:1px solid rgba(255,255,255,0.05);
-  display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5rem;
-}
-.cs-step{border-left:2px solid rgba(93,202,165,0.3);padding-left:1rem}
-.cs-step:nth-child(2){border-color:rgba(239,159,39,0.3)}
-.cs-step:nth-child(3){border-color:rgba(26,115,232,0.3)}
-.cs-step .phase{font-size:11px;font-weight:700;color:var(--teal-mid);letter-spacing:1px;text-transform:uppercase}
-.cs-step .phase.amber{color:#fac765}
-.cs-step .phase.blue{color:#8ab4f8}
-.cs-step p{font-size:13px;color:rgba(255,255,255,0.55);margin-top:6px;line-height:1.6}
+  /* EXPERTISE */
+  .expertise{padding:100px 0; border-bottom:1px solid var(--border); background:var(--bg-soft);}
+  .exp-grid{display:grid; grid-template-columns:1fr; gap:18px;}
+  @media(min-width:720px){ .exp-grid{grid-template-columns:1fr 1fr;} }
+  @media(min-width:1040px){ .exp-grid{grid-template-columns:1fr 1fr 1fr;} }
+  .exp-card{padding:26px; border:1px solid var(--border); border-radius:10px; background:var(--panel); box-shadow:0 2px 10px rgba(17,25,43,0.04), 0 1px 2px rgba(17,25,43,0.03);}
+  .exp-card .idx{font-family:var(--serif); font-size:13px; color:var(--gold); font-weight:600;}
+  .exp-card h3{font-size:16px; margin-top:10px;}
+  .exp-card p{font-size:13.5px; color:var(--text-dim); margin-top:10px;}
 
-/* ── AI SECTION ─────────────────────────────────────── */
-#ai{background:var(--surface-2)}
-.ai-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:20px;
-}
-.ai-card{
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:var(--r-lg);
-  padding:2rem;
-  transition:border-color .2s,transform .2s;
-  position:relative;overflow:hidden;
-}
-.ai-card:hover{border-color:var(--teal);transform:translateY(-2px)}
-.ai-card-full{grid-column:1/-1}
-.ai-card-icon{
-  width:48px;height:48px;border-radius:var(--r-sm);
-  display:flex;align-items:center;justify-content:center;
-  font-size:1.4rem;margin-bottom:1.25rem;
-}
-.ai-card-icon.teal-bg{background:var(--teal-lt)}
-.ai-card-icon.amber-bg{background:var(--amber-lt)}
-.ai-card-icon.blue-bg{background:var(--blue-lt)}
-.ai-card-icon.navy-bg{background:#e8edf5}
-.ai-card h4{
-  font-family:'Google Sans',sans-serif;
-  font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:0.5rem;
-}
-.ai-card .tool-credit{
-  display:inline-flex;align-items:center;gap:5px;
-  font-size:11px;font-weight:600;padding:3px 9px;border-radius:100px;
-  background:var(--surface-3);color:var(--ink-3);margin-bottom:0.75rem;
-}
-.ai-card p{font-size:13px;color:var(--ink-3);line-height:1.65}
-.ai-card .impact-tag{
-  display:inline-flex;margin-top:1rem;
-  background:var(--teal-lt);color:var(--teal-dk);
-  font-size:11px;font-weight:700;padding:4px 10px;border-radius:100px;
-}
-.ai-card .impact-tag.amber{background:var(--amber-lt);color:#7a4f00}
-.ai-card .impact-tag.blue{background:var(--blue-lt);color:#1557b0}
+  /* LIFECYCLE */
+  .lifecycle{padding:100px 0; border-bottom:1px solid var(--border);}
+  .lc-grid{display:grid; grid-template-columns:1fr; gap:0; border:1px solid var(--border); border-radius:10px; overflow:hidden;}
+  @media(min-width:860px){ .lc-grid{grid-template-columns:repeat(4,1fr);} }
+  .lc-phase{padding:30px 26px; border-top:1px solid var(--border);}
+  @media(min-width:860px){ .lc-phase{border-top:none; border-left:1px solid var(--border);} .lc-phase:first-child{border-left:none;} }
+  .lc-phase .lc-num{font-family:var(--serif); color:var(--gold); font-size:13px;}
+  .lc-phase h3{font-size:18px; margin-top:8px;}
+  .lc-phase ul{margin-top:16px; list-style:none;}
+  .lc-phase li{font-size:13px; color:var(--text-dim); padding:7px 0; border-top:1px solid var(--border);}
+  .lc-phase li:first-child{border-top:none;}
 
-/* ── EXPERTISE ──────────────────────────────────────── */
-#expertise{background:var(--surface)}
-.exp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.exp-card{
-  padding:1.5rem;border-radius:var(--r-md);
-  border:1px solid var(--border);
-  transition:border-color .2s;
-}
-.exp-card:hover{border-color:var(--teal)}
-.exp-card .icon{font-size:1.5rem;margin-bottom:0.75rem}
-.exp-card h4{font-family:'Google Sans',sans-serif;font-size:15px;font-weight:700;color:var(--ink);margin-bottom:0.4rem}
-.exp-card p{font-size:13px;color:var(--ink-3);line-height:1.6}
+  /* NEWSLETTER */
+  .newsletter{padding:90px 0; border-bottom:1px solid var(--border); background:var(--bg-soft);}
+  .nl-card{border:1px solid var(--border-2); border-radius:12px; padding:48px; display:flex; flex-wrap:wrap; gap:32px; align-items:center; justify-content:space-between; background:var(--panel); box-shadow:0 2px 10px rgba(17,25,43,0.04), 0 1px 2px rgba(17,25,43,0.03);}
+  .nl-card h3{font-size:24px; max-width:460px;}
+  .nl-card p{font-size:14.5px; color:var(--text-dim); margin-top:12px; max-width:460px;}
+  .nl-right{text-align:right;}
+  .nl-right .num{font-family:var(--serif); font-size:30px; color:var(--gold-soft);}
+  .nl-right .lbl{font-size:12.5px; color:var(--text-dimmer); margin-top:2px;}
+  .nl-right .btn{margin-top:16px;}
 
-/* ── TIMELINE ──────────────────────────────────────── */
-#experience{background:var(--surface-2)}
-.tl{position:relative;padding-left:28px}
-.tl::before{content:'';position:absolute;left:6px;top:4px;bottom:4px;width:1px;background:var(--border)}
-.tl-item{padding-bottom:2.5rem;position:relative}
-.tl-item::before{
-  content:'';position:absolute;left:-28px;top:5px;
-  width:14px;height:14px;border-radius:50%;
-  background:var(--surface);border:2px solid var(--border);
-}
-.tl-item:first-child::before{background:var(--teal);border-color:var(--teal)}
-.tl-date{font-size:11px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
-.tl-role{font-family:'Google Sans',sans-serif;font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:2px}
-.tl-co{font-size:13px;color:var(--ink-3);margin-bottom:0.75rem}
-.tl-bullets{list-style:none}
-.tl-bullets li{
-  font-size:13px;color:var(--ink-3);padding-left:16px;
-  position:relative;margin-bottom:5px;line-height:1.6;
-}
-.tl-bullets li::before{content:'›';position:absolute;left:0;color:var(--teal);font-weight:700}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
-.tag{
-  font-size:11px;font-weight:500;padding:3px 10px;border-radius:100px;
-  background:var(--teal-lt);color:var(--teal-dk);
-}
-.tag.amb{background:var(--amber-lt);color:#7a4f00}
+  /* STACK */
+  .stack-sec{padding:70px 0; border-bottom:1px solid var(--border);}
+  .stack-list{display:flex; flex-wrap:wrap; gap:12px; margin-top:28px;}
+  .chip{border:1px solid var(--border-2); border-radius:30px; padding:9px 18px; font-size:13.5px; color:var(--text-dim);}
 
-/* ── PLAYBOOK ──────────────────────────────────────── */
-#playbook{background:var(--navy)}
-#playbook .label{color:var(--teal-mid)}
-#playbook .title{color:#fff}
-#playbook .subtitle{color:rgba(255,255,255,0.45)}
-.pb-grid{
-  display:grid;grid-template-columns:repeat(4,1fr);
-  gap:1px;background:rgba(255,255,255,0.06);
-  border:1px solid rgba(255,255,255,0.06);
-  border-radius:var(--r-lg);overflow:hidden;margin-top:2.5rem;
-}
-.pb-col{
-  background:rgba(255,255,255,0.02);
-  padding:1.75rem;transition:background .2s;
-}
-.pb-col:hover{background:rgba(255,255,255,0.05)}
-.pb-n{font-size:11px;font-weight:700;color:rgba(255,255,255,0.2);letter-spacing:2px}
-.pb-phase{
-  font-family:'Google Sans',sans-serif;
-  font-size:1.1rem;font-weight:700;color:#fff;
-  margin:8px 0 1.25rem;
-}
-.pb-phase.teal{color:var(--teal-mid)}
-.pb-phase.amb{color:var(--amber)}
-.pb-col ul{list-style:none}
-.pb-col ul li{font-size:12px;color:rgba(255,255,255,0.45);padding:5px 0;border-bottom:1px solid rgba(255,255,255,0.04)}
+  /* CREDENTIALS */
+  .credentials{padding:90px 0; border-bottom:1px solid var(--border); background:var(--bg-soft);}
+  .cred-grid{display:grid; grid-template-columns:1fr; gap:36px;}
+  @media(min-width:760px){ .cred-grid{grid-template-columns:1fr 1fr;} }
+  .cred-grid h3{font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--gold-soft); margin-bottom:18px;}
+  .cred-item{padding:14px 0; border-top:1px solid var(--border); display:flex; justify-content:space-between; gap:12px;}
+  .cred-item:first-of-type{border-top:none;}
+  .cred-item .t{font-size:14.5px; color:var(--text); font-weight:500;}
+  .cred-item .s{font-size:12.5px; color:var(--text-dimmer); margin-top:3px;}
 
-/* ── NEWSLETTER ─────────────────────────────────────── */
-#newsletter{background:var(--surface)}
-.nl-card{
-  background:var(--surface-2);
-  border:1px solid var(--border);
-  border-radius:var(--r-xl);
-  padding:3rem;
-  display:grid;grid-template-columns:1fr 200px;gap:3rem;align-items:center;
-}
-.nl-badge{
-  display:inline-flex;align-items:center;gap:8px;
-  background:var(--amber-lt);color:#7a4f00;
-  padding:5px 14px;border-radius:100px;
-  font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;
-  margin-bottom:1rem;
-}
-.nl-card h3{font-family:'Google Sans',sans-serif;font-size:1.5rem;font-weight:700;color:var(--ink);margin-bottom:0.6rem}
-.nl-card p{font-size:14px;color:var(--ink-3);line-height:1.7;margin-bottom:1.5rem}
-.nl-stat{text-align:center;padding:2rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg)}
-.nl-stat .big{font-family:'Google Sans',sans-serif;font-size:3.5rem;font-weight:700;color:var(--teal);line-height:1}
-.nl-stat .lbl{font-size:12px;color:var(--ink-4);margin-top:6px}
+  /* CONTACT */
+  .contact{padding:110px 0; text-align:center;}
+  .contact h2{font-size:clamp(28px,4vw,44px); max-width:700px; margin:0 auto;}
+  .contact h2 .kicker{margin-left:auto; margin-right:auto;}
+  .contact p{color:var(--text-dim); margin:22px auto 0; max-width:560px; font-size:16px;}
+  .contact-ctas{display:flex; flex-wrap:wrap; gap:14px; justify-content:center; margin-top:38px;}
+  footer{border-top:1px solid var(--border); padding:32px; text-align:center; font-size:13px; color:var(--text-dimmer);}
+  footer a{color:var(--text-dim);}
 
-/* ── TOOLS ───────────────────────────────────────────── */
-#tools{background:var(--surface-2)}
-.tools-flex{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.75rem}
-.tool{
-  display:inline-flex;align-items:center;gap:7px;
-  padding:8px 16px;border-radius:100px;
-  border:1px solid var(--border);background:var(--surface);
-  font-size:13px;font-weight:500;color:var(--ink-3);
-  transition:border-color .15s,color .15s;
-}
-.tool:hover{border-color:var(--teal);color:var(--teal)}
-.tool.hl{background:var(--teal-lt);border-color:transparent;color:var(--teal-dk)}
-
-/* ── AWARDS ──────────────────────────────────────────── */
-#creds{background:var(--surface)}
-.awards{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.5rem}
-.award{
-  display:inline-flex;align-items:center;gap:8px;
-  background:var(--amber-lt);color:#7a4f00;
-  border:1px solid #f6d580;
-  border-radius:var(--r-sm);padding:10px 16px;
-  font-size:13px;font-weight:500;
-}
-.award::before{content:'★';color:var(--amber)}
-.certs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:1.5rem}
-.cert{
-  background:var(--surface-2);border:1px solid var(--border);
-  border-radius:var(--r-sm);padding:1rem 1.25rem;
-  display:flex;align-items:center;gap:12px;
-}
-.cert-dot{width:8px;height:8px;border-radius:50%;background:var(--teal);flex-shrink:0}
-.cert-name{font-size:13px;font-weight:600;color:var(--ink);line-height:1.3}
-.cert-by{font-size:11px;color:var(--ink-4);margin-top:2px}
-
-/* ── CONTACT ─────────────────────────────────────────── */
-#contact{
-  background:var(--navy);
-  text-align:center;
-  padding:6rem 5%;
-}
-#contact .title{color:#fff}
-#contact .subtitle{color:rgba(255,255,255,0.45);margin:0 auto 2.5rem}
-.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-
-/* ── FOOTER ─────────────────────────────────────────── */
-footer{
-  background:#050d1a;padding:1.25rem 5%;
-  display:flex;justify-content:space-between;align-items:center;
-  font-size:12px;color:rgba(255,255,255,0.2);
-}
-
-/* ── RESPONSIVE ─────────────────────────────────────── */
-html,body{overflow-x:hidden;max-width:100%}
-@media(max-width:900px){
-  .hero-inner{grid-template-columns:1fr}
-  .hero-card{display:none}
-  .impact-grid{grid-template-columns:1fr 1fr}
-  .ai-grid{grid-template-columns:1fr}
-  .exp-grid{grid-template-columns:1fr 1fr}
-  .cs-metrics{grid-template-columns:1fr 1fr}
-  .cs-story{grid-template-columns:1fr}
-  .pb-grid{grid-template-columns:1fr 1fr}
-  .nl-card{grid-template-columns:1fr}
-  .certs-grid{grid-template-columns:1fr 1fr}
-  nav .nav-links{display:none}
-}
-@media(max-width:600px){
-  .hero h1{font-size:clamp(1.85rem,7vw,2.4rem)}
-  .hero-inner{padding:5rem 0 3rem}
-  .hero-proof{flex-wrap:wrap;gap:1.25rem}
-  .hero-sub{font-size:0.95rem}
-  .impact-grid,.exp-grid,.certs-grid{grid-template-columns:1fr}
-  .cs-top{grid-template-columns:1fr;padding:1.75rem 1.25rem 1.25rem}
-  .cs-arrow{display:none}
-  .cs-metrics{grid-template-columns:1fr 1fr}
-  .cs-metric{padding:1.25rem}
-  .cs-story{padding:1.25rem}
-  .cs-step{margin-bottom:0.5rem}
-  section{padding:3.5rem 5%}
-  .pb-grid{grid-template-columns:1fr}
-  .ai-card{padding:1.5rem}
-  .section-header .title{font-size:clamp(1.5rem,6vw,2rem)}
-}
+  ::selection{background:var(--gold-dim); color:var(--gold-soft);}
 </style>
 </head>
 <body>
 
-<!-- NAV -->
-<nav>
-  <div class="nav-logo">Abhinav <span>Rastogi</span></div>
-  <div class="nav-links">
-    <a href="#impact">Impact</a>
-    <a href="#casestudy">Case study</a>
-    <a href="#ai">AI work</a>
-    <a href="#newsletter">Newsletter</a>
-    <a href="https://www.linkedin.com/in/abhinavrasttogi/" target="_blank" rel="noopener" class="nav-cta">Connect ↗</a>
-  </div>
-</nav>
+<header>
+  <nav>
+    <div class="brand">Abhinav <span>Rastogi</span></div>
+    <div class="navlinks">
+      <a href="#impact">Impact</a>
+      <a href="#case-study">Case Study</a>
+      <a href="#ai-work">AI Systems</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#newsletter">Newsletter</a>
+    </div>
+    <div class="navcta">
+      <a class="btn btn-ghost" href="mailto:abhinavrasttogi@gmail.com">Email</a>
+      <a class="btn btn-gold" href="https://www.linkedin.com/" target="_blank" rel="noopener">Connect ↗</a>
+    </div>
+  </nav>
+</header>
 
-<!-- HERO -->
-<section class="hero" id="top">
-  <div class="hero-glow"></div>
-  <div class="hero-inner">
+<section class="hero">
+  <div class="wrap hero-grid">
     <div>
-      <div class="hero-eyebrow">Associate Director · Customer Success · B2B SaaS</div>
-      <h1>
-        <span class="hi">Abhinav Rastogi</span>
-        Building enterprise relationships that <em>last</em> and revenue that <em>compounds.</em>
-      </h1>
-      <p class="hero-sub">I help B2B SaaS companies turn their hardest enterprise accounts into their most loyal ones — through data, structure, and genuine partnership. $15.8M ARR across APAC, EMEA and North America.</p>
-      <div class="hero-actions">
-        <a href="https://www.linkedin.com/in/abhinavrasttogi/" target="_blank" rel="noopener" class="btn-solid">View LinkedIn profile ↗</a>
-        <a href="mailto:abhinavrasttogi@gmail.com" class="btn-ghost">Get in touch</a>
-        <a href="https://www.linkedin.com/newsletters/7064079943898476544/" target="_blank" rel="noopener" class="btn-ghost">Read newsletter ↗</a>
+      <div class="pill"><span class="dot"></span> ASSOCIATE DIRECTOR · CUSTOMER SUCCESS &amp; STRATEGY · DISPRZ</div>
+      <h1>Enterprise accounts that <span class="accent">renew</span>, expand,<br>and become your best <span class="accent">reference</span>.</h1>
+      <p class="hero-sub">11+ years building and running the customer success function for B2B SaaS companies across APAC, EMEA and North America — owning a $15.8M, 125&#43; account enterprise portfolio, a six-person CSM team, and the operating model behind both.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="https://www.linkedin.com/" target="_blank" rel="noopener">View LinkedIn profile ↗</a>
+        <a class="btn btn-ghost" href="mailto:abhinavrasttogi@gmail.com">Get in touch</a>
+        <a class="btn btn-ghost" href="#newsletter">Read the newsletter</a>
       </div>
-      <div class="hero-proof">
-        <div class="hero-proof-item"><div class="n">$15.8M</div><div class="l">ARR managed</div></div>
-        <div class="hero-proof-item"><div class="n">35+</div><div class="l">Enterprise accounts</div></div>
-        <div class="hero-proof-item"><div class="n">92%+</div><div class="l">Renewal rate</div></div>
-        <div class="hero-proof-item"><div class="n">3</div><div class="l">Global regions</div></div>
+      <div class="stat-row">
+        <div class="stat"><div class="num">$15.8M</div><div class="lbl">ARR portfolio owned</div></div>
+        <div class="stat"><div class="num">125+</div><div class="lbl">Enterprise accounts</div></div>
+        <div class="stat"><div class="num">13→9%</div><div class="lbl">Churn reduced</div></div>
+        <div class="stat"><div class="num">11+ yrs</div><div class="lbl">B2B SaaS CS</div></div>
       </div>
     </div>
-    <div class="hero-card">
-      <img src="photo.jpg" alt="Abhinav Rastogi" style="width:80px;height:80px;border-radius:50%;object-fit:cover;object-position:top;border:3px solid rgba(93,202,165,0.4);margin-bottom:1.25rem;display:block">
-      <div class="hero-card-name">Abhinav Rastogi</div>
-      <div class="hero-card-role">Associate Director – CS &amp; Strategy · Disprz</div>
-      <div class="kpi-grid">
-        <div class="kpi"><div class="v">13→9%</div><div class="k">Churn reduced</div></div>
-        <div class="kpi"><div class="v">92%+</div><div class="k">Renewals sustained</div></div>
-        <div class="kpi"><div class="v">$119K+</div><div class="k">Expansion ARR</div></div>
-        <div class="kpi"><div class="v">2K+</div><div class="k">Newsletter readers</div></div>
+    <div class="profile-card">
+      <div class="profile-top">
+        <img class="avatar" src="assets/headshot.jpg" alt="Abhinav Rastogi">
+        <div>
+          <div class="pname">Abhinav Rastogi</div>
+          <div class="role">Associate Director, CS &amp; Strategy — Disprz</div>
+        </div>
+      </div>
+      <div class="profile-stats">
+        <div class="pstat"><div class="num">$2.2M</div><div class="lbl">Amazon Europe expansion, 9 countries</div></div>
+        <div class="pstat"><div class="num">6</div><div class="lbl">Enterprise CSMs hired &amp; coached</div></div>
+        <div class="pstat"><div class="num">+15 pts</div><div class="lbl">NPS improvement</div></div>
+        <div class="pstat"><div class="num">$250K</div><div class="lbl">Annual savings, enablement programme</div></div>
       </div>
     </div>
   </div>
 </section>
 
-
-<div class="divider"></div>
-
-<!-- IMPACT -->
-<section id="impact">
-  <div class="section-wrap">
-    <div class="section-header">
-      <div class="label">Quantified outcomes</div>
-      <h2 class="title">Work that moved the needle</h2>
-      <p class="subtitle">These aren't resume metrics. Each number represents a deliberate decision, a hard conversation, or a program built from scratch.</p>
+<section class="impact" id="impact">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="kicker">Quantified outcomes</span>Work that moved the retention and revenue numbers.</h2>
+      <p>Each figure below ties to a program I built and ran — not a team metric I happened to sit near.</p>
     </div>
     <div class="impact-grid">
       <div class="impact-card">
-        <div class="impact-num"><span class="hi">31%</span> churn drop</div>
-        <div class="impact-desc">Reduced global churn from 13% to 9% over 18 months by building predictive health frameworks and structured risk governance across all strategic accounts.</div>
-        <div class="chip">↓ 4 percentage points</div>
-      </div>
-      <div class="impact-card amber">
-        <div class="impact-num"><span class="amber">92%</span>+ renewals</div>
-        <div class="impact-desc">Sustained enterprise renewal performance through outcome-driven EBRs, executive stakeholder mapping, and value realization that tied platform usage to business results.</div>
-        <div class="chip amber">Sustained across FY24–25</div>
-      </div>
-      <div class="impact-card blue">
-        <div class="impact-num"><span style="color:var(--blue)">$2.5M</span> impact</div>
-        <div class="impact-desc">Led GenAI rollout for a global e-commerce leader across multiple European countries — multilingual AI onboarding contributing to $2.5M projected operational impact.</div>
-        <div class="chip blue">GTM execution</div>
+        <div class="big">13% → 9%</div>
+        <h3>Churn Recovery Council</h3>
+        <p>Stood up a cross-functional council across Implementation, CS, Product and Engineering to identify at-risk accounts, fix root causes, and run coordinated recovery plans.</p>
+        <span class="tag">Portfolio-wide · Ongoing</span>
       </div>
       <div class="impact-card">
-        <div class="impact-num"><span class="hi">$119K+</span> expansion</div>
-        <div class="impact-desc">Drove net new expansion ARR through install-base growth identification and cross-functional collaboration with Sales and Revenue Operations.</div>
-        <div class="chip">↑ Net new ARR</div>
+        <div class="big">$2.2M</div>
+        <h3>Amazon Europe expansion</h3>
+        <p>Turned an at-risk strategic account into a $2.2M expansion across nine countries by repositioning the relationship around an AI-native, voice-first learning experience.</p>
+        <span class="tag">Top Performer of the Year, 2026</span>
       </div>
-      <div class="impact-card amber">
-        <div class="impact-num"><span class="amber">$250K</span> saved</div>
-        <div class="impact-desc">Built a Digital Customer Academy with 150+ monthly active learners — reducing onboarding and support overhead by ~$250K annually while improving adoption 15%+.</div>
-        <div class="chip amber">Annual cost reduction</div>
+      <div class="impact-card">
+        <div class="big">+15 pts</div>
+        <h3>Category-level NPS</h3>
+        <p>Introduced semi-annual NPS rated separately by product, support, engineering delivery and CS; aligned owners on feedback and ran detractor recovery — cutting detractors from 29% to 14%.</p>
+        <span class="tag">Org-wide programme</span>
       </div>
-      <div class="impact-card blue">
-        <div class="impact-num"><span style="color:var(--blue)">$5M→$15M</span></div>
-        <div class="impact-desc">Part of the leadership team that scaled the CS operation from $5M to $15M ARR — building the operating models, governance cadences, and team structure that made it possible.</div>
-        <div class="chip blue">3× business growth</div>
+      <div class="impact-card">
+        <div class="big">$250K</div>
+        <h3>Digital Customer Academy</h3>
+        <p>Designed a digital customer education programme that cut repetitive instructor-led training and lifted self-service learning — saving roughly $250K a year.</p>
+        <span class="tag">Annual cost reduction</span>
       </div>
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- CASE STUDY -->
-<section id="casestudy">
-  <div class="section-wrap">
-    <div class="section-header">
-      <div class="label">Featured case study</div>
-      <h2 class="title">One churn signal. Nine countries. A 3× NRR expansion built on AI agents.</h2>
-      <p class="subtitle">How I turned a disengaged European enterprise into an anchor account — by replacing coordination overhead with AI orchestration.</p>
-    </div>
-    <div class="cs-card">
-      <div class="cs-top">
-        <div>
-          <div class="cs-badge">🤖 AI Orchestration · Enterprise · Europe · 9 Countries</div>
-          <h3>9 countries, 15+ AI agents, zero classrooms — and a churn account that became 3×</h3>
-          <p>A large enterprise operating across 9 European countries was quietly disengaging. Multilingual teams couldn't onboard at scale, adoption had flatlined, and the account was heading toward non-renewal. The fix wasn't more training. It was a fundamentally different strategy: an orchestrated layer of AI agents — 15+ voice agents speaking native languages across Europe, paired with learning orchestration agents that auto-assigned journeys, monitored progress, and triggered real-time interventions. No manual coordination. No classrooms. Just AI running the last mile of learning, at scale.</p>
-        </div>
-        <div class="cs-arrow">3×</div>
+      <div class="impact-card">
+        <div class="big">20% / 25%</div>
+        <h3>30-60-90 Day Command Centre</h3>
+        <p>Built Claude-powered onboarding agents on HubSpot and Atlassian MCP integrations to speed time-to-first-value by 20% and cut first Day-90 escalations by 25%.</p>
+        <span class="tag">Claude MCP · HubSpot · Jira</span>
       </div>
-      <div class="cs-metrics">
-        <div class="cs-metric"><div class="v">9</div><div class="l">European countries covered</div></div>
-        <div class="cs-metric"><div class="v">15+</div><div class="l">AI voice &amp; orchestration agents</div></div>
-        <div class="cs-metric"><div class="v">3×</div><div class="l">NRR expansion multiplier</div></div>
-        <div class="cs-metric"><div class="v">$3M</div><div class="l">Account ARR achieved</div></div>
-      </div>
-      <div class="cs-story">
-        <div class="cs-step">
-          <div class="phase">Signal</div>
-          <p>Account health scores declining across all regions. Onboarding completion near zero in non-English markets. Churn signal 90 days from renewal. Executive sponsor disengaged.</p>
-        </div>
-        <div class="cs-step">
-          <div class="phase amber">Orchestrate</div>
-          <p>Designed and deployed an AI agent orchestration strategy: 15+ voice agents in native European languages (Italian, French, German + more), learning orchestration agents auto-assigning role-based journeys, real-time progress monitoring, and AI-powered conversational assessments — all running without a single classroom session.</p>
-        </div>
-        <div class="cs-step">
-          <div class="phase blue">Expand</div>
-          <p>Completion rates recovered across all 9 countries. Leadership saw measurable ROI. The renewal conversation became an expansion conversation — new business units, new markets, same AI-orchestrated model. Churn risk became the portfolio's highest-value relationship.</p>
-        </div>
+      <div class="impact-card">
+        <div class="big">5-stage</div>
+        <h3>Customer Learning Maturity Model</h3>
+        <p>Rolled a five-stage adoption model across 125 enterprise accounts, moving conversations from product usage to business outcomes and ROI — a 15% lift in portfolio adoption and stronger CXO engagement.</p>
+        <span class="tag">125 enterprise accounts</span>
       </div>
     </div>
   </div>
 </section>
 
-<div class="divider"></div>
+<section class="case" id="case-study">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="kicker">Featured case study</span>One churn signal. Nine countries. A $2.2M expansion built on AI orchestration.</h2>
+      <p>How a disengaged European enterprise account became Disprz's Top Performer expansion of 2026.</p>
+    </div>
+    <div class="case-card">
+      <div class="case-top">
+        <div class="case-tag">AI orchestration · Enterprise · Europe · 9 countries</div>
+        <h3>Nine countries, an AI-native relaunch, zero classrooms — and a churn-risk account that became a $2.2M expansion.</h3>
+        <p>A large enterprise account spanning nine European countries was quietly disengaging: multilingual teams couldn't onboard at scale, adoption had flatlined, and the account was heading toward non-renewal. The fix wasn't more training — it was repositioning the entire relationship around an AI-native, voice-first learning experience built for scale across languages and markets.</p>
+      </div>
+      <div class="case-stats">
+        <div><div class="num">9</div><div class="lbl">Countries covered</div></div>
+        <div><div class="num">$2.2M</div><div class="lbl">Expansion ARR</div></div>
+        <div><div class="num">0</div><div class="lbl">Classroom sessions required</div></div>
+        <div><div class="num">2026</div><div class="lbl">Top Performer of the Year</div></div>
+      </div>
+      <div class="case-phases">
+        <div class="phase">
+          <div class="ph-label">Signal</div>
+          <p>Health scores declining across all nine regions. Onboarding completion near zero in non-English markets. Churn signal flagged 90 days from renewal, executive sponsor disengaged.</p>
+        </div>
+        <div class="phase">
+          <div class="ph-label">Orchestrate</div>
+          <p>Repositioned the account around an AI-native, voice-first learning model — native-language enablement, automated journey orchestration, and real-time progress monitoring, replacing manual coordination end to end.</p>
+        </div>
+        <div class="phase">
+          <div class="ph-label">Expand</div>
+          <p>Completion rates recovered across every country. The renewal conversation became an expansion conversation — a $2.2M, nine-country deal, and Disprz's Top Performer of the Year award for 2026.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-<!-- AI WORK -->
-<section id="ai">
-  <div class="section-wrap">
-    <div class="section-header">
-      <div class="label">AI & automation</div>
-      <h2 class="title">Customer Success, powered by AI</h2>
-      <p class="subtitle">I don't just use AI tools — I build operational systems with them. Here's what I've shipped.</p>
+<section class="aiwork" id="ai-work">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="kicker">AI &amp; automation</span>Customer success, run on systems — not spreadsheets.</h2>
+      <p>I don't just use AI tools. I build the operational infrastructure CS teams run on, using Claude MCP, HubSpot, Gainsight and N8N.</p>
     </div>
     <div class="ai-grid">
       <div class="ai-card">
-        <div class="ai-card-icon teal-bg">📊</div>
-        <div class="tool-credit">Claude MCP + HubSpot</div>
-        <h4>Churn Recovery Dashboard</h4>
-        <p>Automated a real-time churn recovery dashboard that surfaces at-risk accounts, flags health score degradation, and generates intervention prompts for CSMs — reducing manual review time and accelerating response speed on high-risk accounts.</p>
-        <div class="impact-tag">Automated risk response</div>
+        <div class="stack">Claude MCP · HubSpot</div>
+        <h3>Weekly CS automation dashboards</h3>
+        <p>Automated dashboards covering churn, expansion, advocacy, the predictive health score model, and implementation/support metrics — giving CSMs and leadership shared, in-depth analytics inside the flow of work.</p>
+        <div class="foot">Coaching infrastructure for a 6-person CSM team</div>
       </div>
       <div class="ai-card">
-        <div class="ai-card-icon teal-bg">🧠</div>
-        <div class="tool-credit">Predictive Analytics + Gainsight</div>
-        <h4>Predictive Health Score Monitor</h4>
-        <p>Built an automated health score monitoring pipeline that pulls signals from product usage, support tickets, and engagement cadence — then feeds a predictive model to forecast renewal likelihood 90 days out, giving the CS team lead time to act.</p>
-        <div class="impact-tag">90-day renewal forecast</div>
+        <div class="stack">Claude MCP · HubSpot · Atlassian</div>
+        <h3>30-60-90 Day Onboarding Command Centre</h3>
+        <p>Claude-powered onboarding agents built on HubSpot and Atlassian MCP integrations, translating customer use cases into structured Success Plans with measurable onboarding milestones.</p>
+        <div class="foot">20% faster time-to-first-value · 25% fewer Day-90 escalations</div>
       </div>
       <div class="ai-card">
-        <div class="ai-card-icon amber-bg">🎙️</div>
-        <div class="tool-credit">ElevenLabs AI Voice</div>
-        <h4>Multilingual AI Voice Avatars for Enablement</h4>
-        <p>Deployed AI voice avatars in Italian, French, and German for enterprise onboarding and product education across EMEA — including a global e-commerce leader operating across multiple European markets. Native-language enablement drove significantly higher adoption — content that would have taken weeks to produce now ships in hours.</p>
-        <div class="impact-tag amber">Italian · French · German</div>
+        <div class="stack">Gainsight · Predictive scoring</div>
+        <h3>Predictive health score model</h3>
+        <p>A health scoring model layered on product usage, support signals and engagement cadence, feeding the Churn Recovery Council's risk reviews and account prioritization.</p>
+        <div class="foot">Core input to the 13%→9% churn programme</div>
       </div>
       <div class="ai-card">
-        <div class="ai-card-icon navy-bg">🤖</div>
-        <div class="tool-credit">Claude MCPs + N8N</div>
-        <h4>Chief of Staff Analytics Board</h4>
-        <p>Built a custom CS operations intelligence board using Claude's MCP integrations — aggregating data from Jira, HubSpot, and CRM sources into a single executive view. Tracks renewal pipeline, adoption health, escalation flags, and team performance — the kind of visibility that used to take a full analytics request to ops.</p>
-        <div class="impact-tag">Real-time CS ops visibility</div>
+        <div class="stack">Claude MCP · N8N</div>
+        <h3>CS operations intelligence board</h3>
+        <p>A custom CS ops board aggregating Jira, HubSpot and CRM data into a single executive view — renewal pipeline, adoption health, escalations and team performance in one place.</p>
+        <div class="foot">Built &amp; owned end-to-end</div>
       </div>
     </div>
   </div>
 </section>
 
-<div class="divider"></div>
-
-<!-- EXPERTISE -->
-<section id="expertise">
-  <div class="section-wrap">
-    <div class="section-header">
-      <div class="label">Core expertise</div>
-      <h2 class="title">What I'm built for</h2>
+<section class="expertise" id="expertise">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="kicker">Core expertise</span>What I'm built for.</h2>
     </div>
     <div class="exp-grid">
-      <div class="exp-card"><div class="icon">💰</div><h4>Revenue retention & NRR</h4><p>Churn modeling, renewal forecasting, GRR/NRR ownership, and expansion identification across complex enterprise portfolios.</p></div>
-      <div class="exp-card"><div class="icon">🏢</div><h4>Executive stakeholder management</h4><p>Multi-threaded C-suite relationships, EBRs/QBRs, executive escalation management, and long-cycle renewal negotiations.</p></div>
-      <div class="exp-card"><div class="icon">🤖</div><h4>AI-led enablement & GTM</h4><p>GenAI product rollouts, AI voice content, automated workflows, and data-driven CS operations using modern tooling.</p></div>
-      <div class="exp-card"><div class="icon">📐</div><h4>CS operating model design</h4><p>Built from scratch: health scoring, risk governance, VoC programs, digital academy, and team performance frameworks.</p></div>
-      <div class="exp-card"><div class="icon">👥</div><h4>CS team leadership</h4><p>Led teams of 6–15 CSMs across enterprise and SMB segments, driving execution consistency and strategic account management.</p></div>
-      <div class="exp-card"><div class="icon">🌏</div><h4>Global account strategy</h4><p>Experience managing enterprise portfolios across APAC, EMEA and North America — navigating cultural, time-zone, and regional complexity.</p></div>
+      <div class="exp-card"><div class="idx">01</div><h3>Revenue retention &amp; NRR/GRR</h3><p>Churn modeling, renewal forecasting, and expansion identification across complex, multi-region enterprise portfolios.</p></div>
+      <div class="exp-card"><div class="idx">02</div><h3>Executive stakeholder management</h3><p>Multi-threaded C-suite relationships, QBRs/EBRs, escalation ownership, and long-cycle renewal negotiations.</p></div>
+      <div class="exp-card"><div class="idx">03</div><h3>AI-led CS operations</h3><p>GenAI rollouts, Claude MCP automation, and data-driven CS workflows built with modern agentic tooling.</p></div>
+      <div class="exp-card"><div class="idx">04</div><h3>CS operating model design</h3><p>Health scoring, risk governance, Voice of Customer programmes, and the Customer Learning Maturity Model, built from scratch.</p></div>
+      <div class="exp-card"><div class="idx">05</div><h3>Team leadership &amp; coaching</h3><p>Hired, coached and mentored CSM teams from 6 to 15 across enterprise and mid-market segments.</p></div>
+      <div class="exp-card"><div class="idx">06</div><h3>Global account strategy</h3><p>Enterprise portfolios across APAC, EMEA and North America — navigating regional, cultural and time-zone complexity at scale.</p></div>
     </div>
   </div>
 </section>
 
-<div class="divider"></div>
-
-<!-- PLAYBOOK -->
-<section id="playbook">
-  <div class="section-wrap">
-    <div class="section-header">
-      <div class="label">How I operate</div>
-      <h2 class="title">The lifecycle framework</h2>
-      <p class="subtitle">Every account I manage runs through the same four-phase model — adapted to each customer's maturity and goals.</p>
+<section class="lifecycle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="kicker">How I operate</span>A standardized 30-60-90 day lifecycle, adapted per account.</h2>
     </div>
-    <div class="pb-grid">
-      <div class="pb-col">
-        <div class="pb-n">01</div>
-        <div class="pb-phase">Onboard</div>
-        <ul><li>Implementation plan</li><li>Time-to-value mapping</li><li>Go-live playbook</li><li>Stakeholder alignment</li><li>Success criteria</li></ul>
+    <div class="lc-grid">
+      <div class="lc-phase">
+        <div class="lc-num">01</div>
+        <h3>Onboard</h3>
+        <ul><li>Implementation handoff</li><li>Time-to-value mapping</li><li>Go-live playbook</li><li>Stakeholder alignment</li></ul>
       </div>
-      <div class="pb-col">
-        <div class="pb-n">02</div>
-        <div class="pb-phase teal">Adopt</div>
-        <ul><li>Digital Academy</li><li>Adoption playbook</li><li>Enablement programs</li><li>Health score tracking</li><li>Usage analytics</li></ul>
+      <div class="lc-phase">
+        <div class="lc-num">02</div>
+        <h3>Adopt</h3>
+        <ul><li>Digital Academy</li><li>Use-case adoption playbook</li><li>Health score tracking</li><li>Usage analytics</li></ul>
       </div>
-      <div class="pb-col">
-        <div class="pb-n">03</div>
-        <div class="pb-phase teal">Retain</div>
-        <ul><li>EBRs &amp; QBRs</li><li>Value realization</li><li>Health scoring</li><li>Churn prevention</li><li>Risk governance</li></ul>
+      <div class="lc-phase">
+        <div class="lc-num">03</div>
+        <h3>Retain</h3>
+        <ul><li>EBRs &amp; QBRs</li><li>Value realization</li><li>Churn Recovery Council</li><li>Risk governance</li></ul>
       </div>
-      <div class="pb-col">
-        <div class="pb-n">04</div>
-        <div class="pb-phase amb">Expand</div>
-        <ul><li>Renewal playbook</li><li>VoC · CAB · PAC</li><li>NPS programs</li><li>Cross-sell motions</li><li>Advocacy building</li></ul>
+      <div class="lc-phase">
+        <div class="lc-num">04</div>
+        <h3>Expand</h3>
+        <ul><li>Renewal playbook</li><li>Customer Advisory Board</li><li>Category NPS programme</li><li>Cross-sell &amp; advocacy</li></ul>
       </div>
     </div>
   </div>
 </section>
 
-<div class="divider" style="background:rgba(255,255,255,0.05)"></div>
-
-<!-- NEWSLETTER -->
-<section id="newsletter" style="background:var(--surface)">
-  <div class="section-wrap">
-    <div class="section-header">
-      <div class="label">Thought leadership</div>
-      <h2 class="title">Writing about CS that matters</h2>
-    </div>
+<section class="newsletter" id="newsletter">
+  <div class="wrap">
     <div class="nl-card">
       <div>
-        <div class="nl-badge">✍ LinkedIn Newsletter</div>
-        <h3>Customer Success &amp; SaaS Growth Strategies</h3>
-        <p>Weekly perspectives on enterprise CS, churn prevention, AI in SaaS, and what it actually takes to retain and grow $10M+ ARR portfolios. Written from the trenches, not from a slide deck.</p>
-        <a href="https://www.linkedin.com/newsletters/7064079943898476544/" target="_blank" rel="noopener" class="btn-solid" style="width:fit-content">Subscribe on LinkedIn ↗</a>
+        <h3><span class="kicker">Thought leadership</span>Customer Success &amp; SaaS Growth Strategies</h3>
+        <p>Weekly perspectives on enterprise CS, churn prevention, and AI in SaaS — written from running a $15.8M portfolio, not from a slide deck.</p>
       </div>
-      <div class="nl-stat">
-        <div class="big">2K+</div>
-        <div class="lbl">Subscribers</div>
+      <div class="nl-right">
+        <div class="num">2K+</div>
+        <div class="lbl">LinkedIn subscribers</div>
+        <a class="btn btn-gold" href="https://www.linkedin.com/" target="_blank" rel="noopener">Subscribe on LinkedIn ↗</a>
       </div>
     </div>
   </div>
 </section>
 
-<div class="divider"></div>
-
-<!-- TOOLS -->
-<section id="tools" style="background:var(--surface-2)">
-  <div class="section-wrap">
-    <div class="section-header">
-      <div class="label">Stack</div>
-      <h2 class="title">Tools I work with</h2>
-    </div>
-    <div class="tools-flex">
-      <span class="tool hl">Gainsight</span>
-      <span class="tool hl">HubSpot</span>
-      <span class="tool hl">Salesforce</span>
-      <span class="tool hl">ChurnZero</span>
-      <span class="tool">Claude MCP</span>
-      <span class="tool">N8N</span>
-      <span class="tool">ElevenLabs</span>
-      <span class="tool">Jira</span>
-      <span class="tool">Confluence</span>
-      <span class="tool">Looker</span>
-      <span class="tool">Disprz LMS</span>
-      <span class="tool">Google Workspace</span>
+<section class="stack-sec">
+  <div class="wrap">
+    <span class="eyebrow">Stack</span>
+    <div class="stack-list">
+      <span class="chip">Gainsight</span><span class="chip">Salesforce</span><span class="chip">HubSpot</span>
+      <span class="chip">ChurnZero</span><span class="chip">Claude (MCP)</span><span class="chip">N8N</span>
+      <span class="chip">Jira</span><span class="chip">Confluence</span><span class="chip">Looker</span>
+      <span class="chip">Disprz LMS</span><span class="chip">Google Workspace</span>
     </div>
   </div>
 </section>
 
-<div class="divider"></div>
-
-<!-- CREDS -->
-<section id="creds" style="background:var(--surface)">
-  <div class="section-wrap">
-    <div class="section-header">
-      <div class="label">Credentials</div>
-      <h2 class="title">Certifications &amp; recognition</h2>
+<section class="credentials">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="kicker">Credentials</span>Certifications, awards &amp; education.</h2>
     </div>
-    <div class="certs-grid">
-      <div class="cert"><div class="cert-dot"></div><div><div class="cert-name">CSM – Success Coaching Level 4</div><div class="cert-by">SuccessHACKER</div></div></div>
-      <div class="cert"><div class="cert-dot"></div><div><div class="cert-name">GenAI for Business Strategy</div><div class="cert-by">DeepLearning.AI</div></div></div>
-      <div class="cert"><div class="cert-dot"></div><div><div class="cert-name">Building AI Agents</div><div class="cert-by">N8N</div></div></div>
-      <div class="cert"><div class="cert-dot"></div><div><div class="cert-name">Agile Project Management</div><div class="cert-by">Atlassian University</div></div></div>
-      <div class="cert"><div class="cert-dot"></div><div><div class="cert-name">Customer Success &amp; Key Account Mgmt</div><div class="cert-by">LinkedIn Learning</div></div></div>
-      <div class="cert"><div class="cert-dot"></div><div><div class="cert-name">MBA – Marketing &amp; HR</div><div class="cert-by">IMT Nagpur</div></div></div>
-    </div>
-    <div class="awards">
-      <div class="award">CS Leader – Enterprise Category, Disprz FY2024–25</div>
-      <div class="award">Employee Spotlight Award, Disprz FY2023–24</div>
-      <div class="award">Best Team Leader – CS, IndiaMart FY2020–21</div>
+    <div class="cred-grid">
+      <div>
+        <h3>Certifications</h3>
+        <div class="cred-item"><span class="t">Customer Success Manager — Success Coaching Level 4</span><span class="s">SuccessHACKER</span></div>
+        <div class="cred-item"><span class="t">GenAI for Business Strategy</span><span class="s">DeepLearning.AI</span></div>
+        <div class="cred-item"><span class="t">Building AI Agents</span><span class="s">N8N</span></div>
+        <div class="cred-item"><span class="t">Agile Project Management</span><span class="s">Atlassian University</span></div>
+        <div class="cred-item"><span class="t">Customer Success &amp; Key Account Management</span><span class="s">LinkedIn Learning</span></div>
+        <div class="cred-item"><span class="t">MBA, Marketing &amp; HR</span><span class="s">IMT Nagpur</span></div>
+      </div>
+      <div>
+        <h3>Awards &amp; recognition</h3>
+        <div class="cred-item"><span class="t">Top Performer of the Year — Amazon Europe $2.2M Expansion</span><span class="s">Disprz, 2026</span></div>
+        <div class="cred-item"><span class="t">CS Leader — Enterprise Category Award</span><span class="s">Disprz, FY2024–25</span></div>
+        <div class="cred-item"><span class="t">Employee Spotlight Award</span><span class="s">Disprz, FY2023–24</span></div>
+        <div class="cred-item"><span class="t">Best Team Leader — Customer Success</span><span class="s">IndiaMart, FY2020–21</span></div>
+        <div class="cred-item"><span class="t">Author, LinkedIn Newsletter</span><span class="s">CS &amp; SaaS Growth</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
-<section id="contact">
-  <div class="section-wrap">
-    <h2 class="title">Open to the right opportunity</h2>
-    <p class="subtitle">I'm looking for senior Customer Success, VP CS, or Revenue Leadership roles in B2B SaaS. If you're building something ambitious and need someone who can protect revenue while growing it — let's talk.</p>
-    <div class="contact-links">
-      <a href="https://www.linkedin.com/in/abhinavrasttogi/" target="_blank" rel="noopener" class="btn-solid">LinkedIn profile ↗</a>
-      <a href="mailto:abhinavrasttogi@gmail.com" class="btn-ghost">abhinavrasttogi@gmail.com</a>
-      <a href="https://www.linkedin.com/newsletters/7064079943898476544/" target="_blank" rel="noopener" class="btn-ghost">Newsletter ↗</a>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2><span class="kicker">Open to the right opportunity</span>Looking for senior Customer Success, VP CS, or Revenue Leadership roles.</h2>
+    <p>If you're building or scaling an enterprise CS function in B2B SaaS, I'd welcome the conversation.</p>
+    <div class="contact-ctas">
+      <a class="btn btn-gold" href="mailto:abhinavrasttogi@gmail.com">abhinavrasttogi@gmail.com</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn btn-ghost" href="tel:+919536456561">+91 95364 56561</a>
     </div>
   </div>
 </section>
 
 <footer>
-  <span>Abhinav Rastogi · Customer Success Leader</span>
-  <span>abhinavrasttogi@gmail.com · +91-9536456561</span>
+  © 2026 Abhinav Rastogi · Associate Director, Customer Success &amp; Strategy · <a href="mailto:abhinavrasttogi@gmail.com">abhinavrasttogi@gmail.com</a>
 </footer>
 
-<script>
-
-</script>
 </body>
 </html>
