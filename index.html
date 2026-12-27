@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Abhinav Rastogi — Customer Success &amp; Strategy Leader</title>
 <meta name="description" content="Associate Director, Customer Success &amp; Strategy at Disprz. 11+ years leading enterprise CS across APAC, EMEA and North America. $15.8M ARR, 125+ accounts.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Abhinav Rastogi — Customer Success &amp; Strategy Leader">
+<meta property="og:description" content="Associate Director, CS &amp; Strategy at Disprz. 11+ years leading enterprise CS across APAC, EMEA and North America. $15.8M ARR, 125+ accounts, churn cut 13%→9%.">
+<meta property="og:image" content="https://abhinavrasttogi.netlify.app/assets/headshot.jpg">
+<meta property="og:url" content="https://abhinavrasttogi.netlify.app/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Abhinav Rastogi — Customer Success &amp; Strategy Leader">
+<meta name="twitter:description" content="Associate Director, CS &amp; Strategy at Disprz. 11+ years leading enterprise CS across APAC, EMEA and North America.">
+<meta name="twitter:image" content="https://abhinavrasttogi.netlify.app/assets/headshot.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2313192b'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='600' fill='%23e8c877' text-anchor='middle'%3EAR%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -89,9 +99,10 @@
     pointer-events:none;
   }
   .hero-grid{display:grid; grid-template-columns:1fr; gap:56px; align-items:start; position:relative;}
+  .hero-grid > *{min-width:0;}
   @media(min-width:980px){ .hero-grid{grid-template-columns:1.25fr 0.9fr;} }
   .pill{
-    display:inline-flex; align-items:center; gap:8px;
+    display:inline-flex; flex-wrap:wrap; align-items:center; gap:8px; max-width:100%;
     border:1px solid var(--border-2); border-radius:30px; padding:7px 16px 7px 12px;
     font-size:12.5px; letter-spacing:0.05em; color:var(--text-dim); margin-bottom:28px;
   }
@@ -100,9 +111,11 @@
   .hero h1 .accent{color:var(--gold-soft);}
   .hero-sub{margin-top:24px; font-size:17px; color:var(--text-dim); max-width:560px;}
   .hero-ctas{display:flex; flex-wrap:wrap; gap:12px; margin-top:34px;}
-  .stat-row{display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin-top:56px; border-top:1px solid var(--border);}
-  .stat-row .stat{padding:22px 20px 0 0; border-right:1px solid var(--border);}
-  .stat-row .stat:last-child{border-right:none;}
+  .stat-row{display:grid; grid-template-columns:repeat(2,1fr); gap:0; margin-top:56px; border-top:1px solid var(--border);}
+  @media(min-width:560px){ .stat-row{grid-template-columns:repeat(4,1fr);} }
+  .stat-row .stat{padding:22px 20px 16px 0; border-right:1px solid var(--border); min-width:0;}
+  .stat-row .stat:nth-child(2){border-right:none;}
+  @media(min-width:560px){ .stat-row .stat:nth-child(2){border-right:1px solid var(--border);} .stat-row .stat:last-child{border-right:none;} }
   .stat .num{font-family:var(--serif); font-size:28px; color:var(--gold-soft); font-weight:600;}
   .stat .lbl{font-size:12.5px; color:var(--text-dimmer); margin-top:4px;}
 
@@ -138,6 +151,23 @@
   .impact-card h3{font-size:15.5px; margin-top:10px; color:var(--text); font-weight:600;}
   .impact-card p{font-size:13.5px; color:var(--text-dim); margin-top:10px;}
   .impact-card .tag{font-size:11.5px; color:var(--text-dimmer); margin-top:16px; padding-top:14px; border-top:1px solid var(--border); display:block; letter-spacing:.03em; text-transform:uppercase;}
+
+  /* EXPERIENCE */
+  .experience{padding:100px 0; border-bottom:1px solid var(--border); background:var(--bg-soft);}
+  .exp-timeline{position:relative; max-width:760px; margin-left:4px; padding-left:28px; border-left:2px solid var(--border-2);}
+  .exp-entry{position:relative; padding-bottom:40px;}
+  .exp-entry:last-child{padding-bottom:0;}
+  .exp-entry::before{
+    content:''; position:absolute; left:-33px; top:4px; width:10px; height:10px;
+    border-radius:50%; background:var(--gold); box-shadow:0 0 0 4px var(--bg-soft);
+  }
+  .exp-head{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px;}
+  .exp-role{font-family:var(--serif); font-size:18px; font-weight:600; color:var(--text);}
+  .exp-dates{font-size:12.5px; color:var(--text-dimmer); white-space:nowrap;}
+  .exp-co{font-size:13.5px; color:var(--gold-soft); font-weight:600; margin-top:4px;}
+  .exp-entry p{font-size:14px; color:var(--text-dim); margin-top:12px; max-width:620px;}
+  .exp-clients{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px;}
+  .exp-clients span{font-size:11.5px; border:1px solid var(--border-2); border-radius:20px; padding:4px 12px; color:var(--text-dim);}
 
   /* CASE STUDY */
   .case{padding:100px 0; border-bottom:1px solid var(--border); background:var(--bg-soft);}
@@ -207,6 +237,8 @@
 
   /* STACK */
   .stack-sec{padding:70px 0; border-bottom:1px solid var(--border);}
+  .stack-sec h2{font-size:clamp(22px,2.6vw,28px); font-family:var(--serif); font-weight:600;}
+  .stack-sec h2 .kicker{display:block; font-family:var(--sans); font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold-soft); font-weight:600; margin-bottom:12px;}
   .stack-list{display:flex; flex-wrap:wrap; gap:12px; margin-top:28px;}
   .chip{border:1px solid var(--border-2); border-radius:30px; padding:9px 18px; font-size:13.5px; color:var(--text-dim);}
 
@@ -248,6 +280,7 @@
     <div class="brand">Abhinav <span>Rastogi</span></div>
     <div class="navlinks">
       <a href="#impact">Impact</a>
+      <a href="#experience">Career</a>
       <a href="#case-study">Case Study</a>
       <a href="#ai-work">AI Systems</a>
       <a href="#expertise">Expertise</a>
@@ -255,7 +288,7 @@
     </div>
     <div class="navcta">
       <a class="btn btn-ghost" href="mailto:abhinavrasttogi@gmail.com">Email</a>
-      <a class="btn btn-gold" href="https://www.linkedin.com/" target="_blank" rel="noopener">Connect ↗</a>
+      <a class="btn btn-gold" href="https://www.linkedin.com/in/abhinavrasttogi" target="_blank" rel="noopener">Connect ↗</a>
     </div>
   </nav>
 </header>
@@ -267,7 +300,7 @@
       <h1>Enterprise accounts that <span class="accent">renew</span>, expand,<br>and become your best <span class="accent">reference</span>.</h1>
       <p class="hero-sub">11+ years building and running the customer success function for B2B SaaS companies across APAC, EMEA and North America — owning a $15.8M, 125&#43; account enterprise portfolio, a six-person CSM team, and the operating model behind both.</p>
       <div class="hero-ctas">
-        <a class="btn btn-gold" href="https://www.linkedin.com/" target="_blank" rel="noopener">View LinkedIn profile ↗</a>
+        <a class="btn btn-gold" href="https://www.linkedin.com/in/abhinavrasttogi" target="_blank" rel="noopener">View LinkedIn profile ↗</a>
         <a class="btn btn-ghost" href="mailto:abhinavrasttogi@gmail.com">Get in touch</a>
         <a class="btn btn-ghost" href="#newsletter">Read the newsletter</a>
       </div>
@@ -336,8 +369,40 @@
       <div class="impact-card">
         <div class="big">5-stage</div>
         <h3>Customer Learning Maturity Model</h3>
-        <p>Rolled a five-stage adoption model across 125 enterprise accounts, moving conversations from product usage to business outcomes and ROI — a 15% lift in portfolio adoption and stronger CXO engagement.</p>
+        <p>Rolled a five-stage adoption model across 125 enterprise accounts, moving conversations from product usage to business outcomes and ROI — a 15% lift in portfolio adoption and stronger CHRO and CXO engagement.</p>
         <span class="tag">125 enterprise accounts</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="experience" id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="kicker">Career</span>11+ years, four companies, one throughline: retention and expansion.</h2>
+      <p>From franchise renewals to a $15.8M enterprise portfolio — the roles that built the operating model.</p>
+    </div>
+    <div class="exp-timeline">
+      <div class="exp-entry">
+        <div class="exp-head"><div class="exp-role">Associate Director, Customer Success &amp; Strategy</div><div class="exp-dates">Jul 2021 – Present</div></div>
+        <div class="exp-co">Disprz — LMS / L&amp;D SaaS Platform</div>
+        <p>Own a $15.8M, 125+ account enterprise portfolio across APAC, EMEA and North America; hire, coach and mentor six enterprise CSMs. Built the Churn Recovery Council, the 30-60-90 Day Command Centre, and the Customer Learning Maturity Model.</p>
+      </div>
+      <div class="exp-entry">
+        <div class="exp-head"><div class="exp-role">Senior Customer Success Manager</div><div class="exp-dates">Nov 2018 – Jun 2021</div></div>
+        <div class="exp-co">IndiaMart Intermesh Ltd — B2B Marketplace SaaS</div>
+        <p>Led and coached a 15-member CS team across a 200+ account portfolio in India while directly owning strategic enterprise accounts. Held retention above 90%, delivered 20% YoY revenue growth, and ran QBRs/EBRs with major enterprise accounts. Recognized as Best Team Leader, Customer Success, FY2020-21.</p>
+        <div class="exp-clients"><span>LG</span><span>Panasonic</span><span>JCB</span><span>Mahindra</span></div>
+      </div>
+      <div class="exp-entry">
+        <div class="exp-head"><div class="exp-role">Customer Success Manager</div><div class="exp-dates">Apr 2018 – Jun 2018</div></div>
+        <div class="exp-co">Markk Inc. — Consumer SaaS Platform</div>
+        <p>Closed 150+ SaaS contracts (~20% of company revenue) and drove 10,000+ activations across India through structured multi-city onboarding; introduced a post-sale check-in cadence that surfaced early churn signals.</p>
+      </div>
+      <div class="exp-entry">
+        <div class="exp-head"><div class="exp-role">Customer Success Consultant</div><div class="exp-dates">May 2015 – May 2017</div></div>
+        <div class="exp-co">CL Educate Ltd (Career Launcher) — Education &amp; Training</div>
+        <p>Grew course renewals 20% YoY across 25+ franchise and institutional partners through structured account-review cadences that caught learner drop-off risk early.</p>
       </div>
     </div>
   </div>
@@ -470,7 +535,7 @@
       <div class="nl-right">
         <div class="num">2K+</div>
         <div class="lbl">LinkedIn subscribers</div>
-        <a class="btn btn-gold" href="https://www.linkedin.com/" target="_blank" rel="noopener">Subscribe on LinkedIn ↗</a>
+        <a class="btn btn-gold" href="https://www.linkedin.com/in/abhinavrasttogi" target="_blank" rel="noopener">Subscribe on LinkedIn ↗</a>
       </div>
     </div>
   </div>
@@ -478,7 +543,7 @@
 
 <section class="stack-sec">
   <div class="wrap">
-    <span class="eyebrow">Stack</span>
+    <h2><span class="kicker">Stack</span>Tools I run customer success on.</h2>
     <div class="stack-list">
       <span class="chip">Gainsight</span><span class="chip">Salesforce</span><span class="chip">HubSpot</span>
       <span class="chip">ChurnZero</span><span class="chip">Claude (MCP)</span><span class="chip">N8N</span>
@@ -502,10 +567,11 @@
         <div class="cred-item"><span class="t">Agile Project Management</span><span class="s">Atlassian University</span></div>
         <div class="cred-item"><span class="t">Customer Success &amp; Key Account Management</span><span class="s">LinkedIn Learning</span></div>
         <div class="cred-item"><span class="t">MBA, Marketing &amp; HR</span><span class="s">IMT Nagpur</span></div>
+        <div class="cred-item"><span class="t">B.Tech, Electronics &amp; Communication</span><span class="s">M.I.E.T Meerut</span></div>
       </div>
       <div>
         <h3>Awards &amp; recognition</h3>
-        <div class="cred-item"><span class="t">Top Performer of the Year — Amazon Europe $2.2M Expansion</span><span class="s">Disprz, 2026</span></div>
+        <div class="cred-item"><span class="t">Top Performer of the Year — Amiigo/Amazon Europe $2.2M Expansion</span><span class="s">Disprz, 2026</span></div>
         <div class="cred-item"><span class="t">CS Leader — Enterprise Category Award</span><span class="s">Disprz, FY2024–25</span></div>
         <div class="cred-item"><span class="t">Employee Spotlight Award</span><span class="s">Disprz, FY2023–24</span></div>
         <div class="cred-item"><span class="t">Best Team Leader — Customer Success</span><span class="s">IndiaMart, FY2020–21</span></div>
@@ -521,7 +587,7 @@
     <p>Reach out directly, or connect on LinkedIn.</p>
     <div class="contact-ctas">
       <a class="btn btn-gold" href="mailto:abhinavrasttogi@gmail.com">abhinavrasttogi@gmail.com</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/abhinavrasttogi" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a class="btn btn-ghost" href="tel:+919536456561">+91 95364 56561</a>
     </div>
   </div>
